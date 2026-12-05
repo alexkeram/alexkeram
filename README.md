@@ -18,14 +18,14 @@ production-ready AI solutions.
 
 ## Tech Stack
 
-Python and data · Python, SQL, PostgreSQL, SQLAlchemy, pandas, NumPy, SciPy, ETL, data warehousing, dataset preparation, data quality validation
-Tabular ML and model evaluation · scikit-learn, CatBoost, PyTorch, tabular classification, cross-validation, classification threshold tuning, SHAP
-Recommender systems · Collaborative filtering, content-based filtering, Implicit
-LLM systems · LLMs, RAG, MCP, Hugging Face, Flowise, LLM evaluation
-Search and retrieval · Text embeddings, semantic search, hybrid search, reranking, FAISS, ChromaDB
-Backend and cloud · FastAPI, REST APIs, JobLogic API, multi-tenant architecture, Microsoft Azure, Azure Virtual Machines, AWS, Azure Blob Storage
-MLOps · MLflow, Docker, Git, GitLab CI/CD, GitHub Actions, pytest, automated testing, batch inference, model monitoring, inference benchmarking, cron
-Computer vision · OpenCV, semantic segmentation, binary and multiclass image classification, model fine-tuning, expert-annotated ground truth
+- Python and data · Python, SQL, PostgreSQL, SQLAlchemy, pandas, NumPy, SciPy, ETL, data warehousing, dataset preparation, data quality validation
+- Tabular ML and model evaluation · scikit-learn, CatBoost, PyTorch, tabular classification, cross-validation, classification threshold tuning, SHAP
+- Recommender systems · Collaborative filtering, content-based filtering, Implicit
+- LLM systems · LLMs, RAG, MCP, Hugging Face, Flowise, LLM evaluation
+- Search and retrieval · Text embeddings, semantic search, hybrid search, reranking, FAISS, ChromaDB
+- Backend and cloud · FastAPI, REST APIs, JobLogic API, multi-tenant architecture, Microsoft Azure, Azure Virtual Machines, AWS, Azure Blob Storage
+- MLOps · MLflow, Docker, Git, GitLab CI/CD, GitHub Actions, pytest, automated testing, batch inference, model monitoring, inference benchmarking, cron
+- Computer vision · OpenCV, semantic segmentation, binary and multiclass image classification, model fine-tuning, expert-annotated ground truth
 
 
 **Contact:** https://www.linkedin.com/in/alexkeramika/ 
